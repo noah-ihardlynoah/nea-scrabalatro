@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+<!--
+
+!-->
+
+
+{% block title %}
+Account Dashboard | Scrabalatro
+{% endblock %}
+
+{% block head %}
+
+
+
+
+{% endblock %}
+
+{% block body %}
+
+<!-- Yippee! Logged in!
+
+<a href="{{url_for('logout')}}">Bored? Log out</a> -->
+
+<div class="topbar_notloggedin">
+    <h1 class="logo"><a href="/">SCRABALATRO</a></h1>
+    <h2 class="activetopbar_notloggedinbutton"><a href="/play">Play</a></h2>
+    <h5 class="topbar_notloggedinbutton"><a href="{{url_for('logout')}}">Logout</a></h5>
+    <h3>(Balatro with Scrabble tiles)</h3>
+    <div class="userpicture">
+        <img src="{{ url_for('static', filename='user.png') }}" alt="User" style="width:40px;height:40px;">
+    </div>
+    <!-- To reference the current account, use jinja e.g. {{ current_user.username }} -->
+    <h6 class="topbar_username">{{current_user.username}}</h6>
+</div>
+
+
+
+
+{% endblock %}

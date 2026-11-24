@@ -59,6 +59,7 @@
 
 
 /* TOP BAR WHEN NOT LOGGED IN - for info page and login/register */
+.topbar,
 .topbar_notloggedin {
     display: grid;
     grid-template-columns: 1fr auto auto auto;
@@ -69,6 +70,7 @@
     padding-bottom: 0px;
 }
 
+.topbar_button,
 .topbar_notloggedinbutton {
     font-family: "Londrina Outline";
     font-weight: 400;
@@ -84,6 +86,8 @@
 
 
 /* WEEWOOWEEWOO!!! AI ALERT WEEWOO */
+.topbar_button,
+.activetopbar_button,
 .topbar_notloggedinbutton a,
 .activetopbar_notloggedinbutton a,
 h1 a {
@@ -92,11 +96,12 @@ h1 a {
 }
 /* WEEWOOWEEWOO!!! AI ALERT FINISHED WEEWOO */
 
-
+.topbar_button:hover,
 .topbar_notloggedinbutton:hover{
     font-family: "Londrina Solid";
 }
 
+.activetopbar_button,
 .activetopbar_notloggedinbutton{
     position: relative;
     font-family: "Londrina Solid";
@@ -113,6 +118,7 @@ h1 a {
 
 
 /* WEEWOOWEEWOO!!! AI ALERT WEEWOO */
+.activetopbar_button,
 .activetopbar_notloggedinbutton::after{
     content: "";
     position: absolute;
@@ -125,6 +131,7 @@ h1 a {
 }
 /* WEEWOOWEEWOO!!! AI ALERT FINISHED WEEWOO */
 
+.topbar h1,
 .topbar_notloggedin h1 {
     font-family: "Londrina Shadow";
     font-weight: 400;
@@ -137,14 +144,20 @@ h1 a {
     margin: 0;
     color: #f2f2f2;
 }
+
+.topbar h2,
 .topbar_notloggedin h2 {
     grid-column: 2;
     grid-row: 1 / span 2;
 }
+
+.topbar h4,
 .topbar_notloggedin h4 {
     grid-column: 3;
     grid-row: 1 / span 2;
 }
+
+.topbar h3,
 .topbar_notloggedin h3 {
     font-family: "Londrina Shadow";
     font-weight: 400;
@@ -158,8 +171,38 @@ h1 a {
     margin: 0;
     color: #f2f2f2;
 }
+
+.topbar h5,
 .topbar_notloggedin h5 {
     grid-column: 4;
+    grid-row: 1 / span 2;
+}
+
+.topbar h6,
+.topbar_notloggedin h6 {
+    font-family: "Londrina Solid";
+    font-weight: 200;
+    font-size: 14px;
+    color: #f2f2f2;
+    padding-right: 10px;
+    grid-column: 6;
+    grid-row: 1 / span 2;
+}
+
+.topbar h7,
+.topbar_notloggedin h7 {
+    font-family: "Londrina Solid";
+    font-weight: 400;
+    font-size: 14px;
+    color: #f2f2f2;
+    padding-right: 10px;
+    grid-column: 6;
+    grid-row: 1 / span 2;
+}
+
+.userpicture {
+    padding-right: 5px;
+    grid-column: 5;
     grid-row: 1 / span 2;
 }
 

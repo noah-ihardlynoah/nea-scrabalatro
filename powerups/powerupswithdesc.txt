@@ -1,1 +1,13 @@
-
+# Where the changes start: WEEWOO AI ALERT STARTS
+[Sacrificial Sword] [An ornate ceremonial sword resting diagonally beside a glowing letter tile, with golden sparks and a second tile dissolving into light; playful and non-violent, with no blood]
+[Pennant] [A bright pennant flag beside a row of exchange tokens, with each remaining exchange glowing and lively score sparks]
+[Last Word] [A glowing final word tile on a game board beside an exchange counter at zero, lit by a dramatic last-turn halo]
+[Petrified Tile] [A rugged gray stone letter tile emerging from a cracked tile bag, surrounded by dust and tiny stone chips]
+[Frequent Speller] [Six colorful word tiles arranged around a ticking clock, with the final tile in the cycle glowing brightly]
+[Nest Egg] [A golden egg nestled among woven twigs, with a few bright coin-like sparkles and warm colors]
+[Typo] [A playful jumble of letter tiles with one tile slightly out of place, as a pencil eraser and tiny correction spark set it right]
+[Final Draft] [A stack of marked-up manuscript pages topped by a crisp final page, with highlighted word tiles repeating in a bright sequence]
+[Underdog] [A small scrappy dog looking up at a row of oversized held letter tiles, with one little tile glowing in a triumphant score burst]
+[Mulligan] [A colorful reroll token spinning beside a pair of game dice, framed by looping refresh arrows and energetic sparks]
+[Grade Skip] [A staircase of colorful word tiles with one step leapt over by a bright upward arrow toward a higher level]
+# Where the changes end: WEEWOO AI FINISHED HUMAN NOW

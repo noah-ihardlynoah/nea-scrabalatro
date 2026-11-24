@@ -1,0 +1,7 @@
+# Where the changes start: WEEWOO AI ALERT STARTS
+[Sacrificial Sword] [An ornate ceremonial sword rests diagonally beside a glowing letter tile while a second tile dissolves into golden light, playful and non-violent]
+[Pennant] [A bright pennant flag stands beside a row of exchange tokens, with each remaining exchange glowing and lively score sparks]
+[Last Word] [A glowing final word tile rests on a game board beside an exchange counter at zero, lit by a dramatic last-turn halo]
+[Petrified Tile] [A rugged gray stone letter tile emerges from a cracked tile bag, surrounded by dust and tiny stone chips]
+[Frequent Speller] [Six colorful word tiles turn around a ticking clock, with the final tile in the cycle glowing brightly]
+# Where the changes end: WEEWOO AI FINISHED HUMAN NOW

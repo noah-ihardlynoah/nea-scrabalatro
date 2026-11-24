@@ -1,14 +1,40 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Account Dashboard | Scrabalatro</title>
-</head>
-<body>
-    Yippee! Logged in!
+{% extends "base.html" %}
 
-    <a href="{{url_for('logout')}}">Bored? Log out</a>
-    
-</body>
-</html>
+<!--
+
+!-->
+
+
+{% block title %}
+Account Dashboard | Scrabalatro
+{% endblock %}
+
+{% block head %}
+
+
+
+
+{% endblock %}
+
+{% block body %}
+
+<!-- Yippee! Logged in!
+
+<a href="{{url_for('logout')}}">Bored? Log out</a> -->
+
+<div class="topbar_notloggedin">
+    <h1 class="logo"><a href="/">SCRABALATRO</a></h1>
+    <h2 class="topbar_notloggedinbutton"><a href="/play">Play</a></h2>
+    <h5 class="topbar_notloggedinbutton"><a href="{{url_for('logout')}}">Logout</a></h5>
+    <h3>(Balatro with Scrabble tiles)</h3>
+    <div class="userpicture">
+        <img src="{{ url_for('static', filename='user.png') }}" alt="User" style="width:40px;height:40px;">
+    </div>
+    <!-- To reference the current account, use jinja e.g. {{ current_user.username }} -->
+    <h7 class="topbar_username">{{current_user.username}}</h7>
+</div>
+
+
+
+
+{% endblock %}

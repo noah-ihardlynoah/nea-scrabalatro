@@ -44,10 +44,10 @@ class RegisterForm(FlaskForm):
     # confirmPassword = PasswordField(validators=[InputRequired(), Length(min=4, max=20)], render_kw={"class":'textarea', "placeholder":"THIS IS NEWe.g.Password1"})
     # submit = SubmitField("THIS IS NEWSign Up", render_kw={"class":'up_register'})
 
-    email = EmailField(validators=[InputRequired(), Length(min=4, max=30)], render_kw={"class":'textarea', "placeholder":"e.g. denreynolds@gmail.com"})
-    username = StringField(validators=[InputRequired(), Length(min=4, max=20)], render_kw={"class":'textarea', "placeholder":"e.g. dayman67"})
-    password = PasswordField(validators=[InputRequired(),EqualTo('confirmPassword', message='Passwords must match'), Length(min=4, max=20)], render_kw={"class":'textarea', "placeholder":"e.g. Password1"})
-    confirmPassword = PasswordField(validators=[InputRequired(), Length(min=4, max=20)], render_kw={"class":'textarea', "placeholder":"e.g. Password1"})
+    email = EmailField(validators=[InputRequired(), Length(min=4, max=30)], render_kw={"class":'textarea'})
+    username = StringField(validators=[InputRequired(), Length(min=4, max=20)], render_kw={"class":'textarea'})
+    password = PasswordField(validators=[InputRequired(),EqualTo('confirmPassword', message='Passwords must match'), Length(min=4, max=20)], render_kw={"class":'textarea'})
+    confirmPassword = PasswordField(validators=[InputRequired(), Length(min=4, max=20)], render_kw={"class":'textarea'})
     submit = SubmitField("Sign Up", render_kw={"class":'up_register'})
 
     def validateEmail(self, email):
@@ -69,7 +69,7 @@ class RegisterForm(FlaskForm):
         )
 
 class LoginForm(FlaskForm):
-    email = EmailField(validators=[InputRequired(), Length(min=4, max=50)], render_kw={"class":'textarea', "placeholder":"e.g. denreynolds@gmail.com"})
+    email = EmailField(validators=[InputRequired(), Length(min=4, max=50)], render_kw={"class":'textarea', "placeholder":"e.g. dennisreynolds@gmail.com"})
     # username = StringField(validators=[InputRequired(), Length(min=4, max=20)], render_kw={"class":'textarea', "placeholder":"THIS IS NEWe.g. dayman67"})
     password = PasswordField(validators=[InputRequired(), Length(min=4, max=20)], render_kw={"class":'textarea', "placeholder":"e.g. Password1"})
     submit = SubmitField("Login", render_kw={"class":'up_login'})
@@ -88,6 +88,11 @@ def index():
 @login_required
 def account():
     return render_template('account.html')
+
+@app.route('/play', methods=['GET','POST'])
+@login_required
+def play():
+    return render_template('play.html')
 
 @app.route('/login', methods=['GET','POST'])
 def login():
@@ -119,7 +124,7 @@ def login():
 @login_required 
 def logout():
     logout_user()
-    return redirect(url_for('login'))
+    return redirect(url_for('index'))
 
 @app.route('/register', methods=['GET','POST'])
 def register():
