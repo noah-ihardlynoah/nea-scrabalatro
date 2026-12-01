@@ -6,7 +6,7 @@
 
 
 {% block title %}
-Account Dashboard | Scrabalatro
+Play | Scrabalatro
 {% endblock %}
 
 {% block head %}
@@ -27,14 +27,45 @@ Account Dashboard | Scrabalatro
     <h2 class="activetopbar_notloggedinbutton"><a href="/play">Play</a></h2>
     <h5 class="topbar_notloggedinbutton"><a href="{{url_for('logout')}}">Logout</a></h5>
     <h3>(Balatro with Scrabble tiles)</h3>
-    <div class="userpicture">
-        <img src="{{ url_for('static', filename='user.png') }}" alt="User" style="width:40px;height:40px;">
+    
+   <div class="userpicture">
+    <a href="/account"><img src="{{ url_for('static', filename='user.png') }}" alt="User" style="width:40px;height:40px;"></a>
     </div>
     <!-- To reference the current account, use jinja e.g. {{ current_user.username }} -->
-    <h6 class="topbar_username">{{current_user.username}}</h6>
+     <div class="username">
+    <a href="/account">
+    <h7 font-class="topbar_username">{{current_user.username}}</h7></a>
+    </div>
 </div>
 
+<div class="playmenu">
+    <break>'
+    </break>
 
+    <div class="playmenuoption">
+        <h1>Tutorial</h1>
+    </div>
 
+    <div class="playmenuoption">
+        <h1>New Game</h1>
+    </div>
+
+    <div class="playmenuoption">
+        <h1>Continue Game</h1>
+    </div>
+
+    <h16>Coming Soon...</h16>
+
+    <div class="playmenuoption">
+        <h1>Play the Daily Seed</h1>
+    </div>
+
+    <div class="playmenuoption">
+        <h1>Leaderboard</h1>
+    </div>
+
+    </div>
+</div>
 
 {% endblock %}
+
